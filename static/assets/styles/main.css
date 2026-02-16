@@ -1,0 +1,36 @@
+.about{
+  background-color: aqua;
+}
+body{
+
+        }
+         table{
+            width: 100%;
+            background-color: aqua;
+            border-collapse: collapse;
+        }
+        th,td{
+            border: 1px solid black;
+            padding: 32px;
+            text-align: center;
+        }
+ .formdetails{
+            background-color: gray;
+            color: black;
+            padding: 25px;
+            width: 400px;
+            border-radius: 20px;
+            margin: 20px auto;
+        }
+h3{
+    text-align: center;
+}
+iframe{
+  background-color: gray;
+
+            padding: 25px;
+            width: 400px;
+            border-radius: 20px;
+            margin: 20px auto;
+            color: blue;
+}
